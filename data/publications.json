@@ -31,7 +31,7 @@
     "year": 2026,
     "is_first_author": false,
     "author_role": "",
-    "citation_count": 1,
+    "citation_count": 2,
     "scholar_cid": "KriQPeEAAAAJ:HDshCWvjkbEC"
   },
   {
@@ -53,8 +53,19 @@
     "year": 2026,
     "is_first_author": false,
     "author_role": "",
-    "citation_count": 12,
+    "citation_count": 16,
     "scholar_cid": "KriQPeEAAAAJ:L8Ckcad2t8MC"
+  },
+  {
+    "id": "ctlink-a-textprompted-segmentation-model-for-linking-radiolo-2026",
+    "title": "CTLink: A Text-Prompted Segmentation Model for Linking Radiology Report Findings to 3D Chest CT Scans",
+    "authors": "M Baharoon, SE Kim, MH Alabbad, L Bijnens, A Piracha, R Alwasiah, ...",
+    "venue": "arXiv preprint arXiv:2611.31222",
+    "year": 2026,
+    "is_first_author": false,
+    "author_role": "",
+    "citation_count": 0,
+    "scholar_cid": "KriQPeEAAAAJ:j3f4tGmQtD8C"
   },
   {
     "id": "different-osteoarthritis-progression-rates-within-earlystage-2026",
@@ -103,6 +114,17 @@
     "scholar_cid": "KriQPeEAAAAJ:mVmsd5A6BfQC"
   },
   {
+    "id": "grounding-radiology-reports-in-3d-chest-ct-results-of-the-re-2026",
+    "title": "Grounding Radiology Reports in 3D Chest CT: Results of the ReXGrounding Challenge",
+    "authors": "M Baharoon, MH Alabbad, SE Kim, X Zhang, L Bijnens, Z Chen, J Wang, ...",
+    "venue": "arXiv preprint arXiv:2611.23862",
+    "year": 2026,
+    "is_first_author": false,
+    "author_role": "",
+    "citation_count": 1,
+    "scholar_cid": "KriQPeEAAAAJ:r0BpntZqJG4C"
+  },
+  {
     "id": "imitation-learning-for-robot-assistance-in-open-surgery-a-mu-2026",
     "title": "Imitation Learning for Robot Assistance in Open Surgery: A Multi-Policy Evaluation on Suture Following",
     "authors": "Xucheng Wang and Zhizhou Yang and Xiaoman Zhang and Sung Eun Kim and Romain Hardy and Pranav Rajpurkar",
@@ -132,7 +154,7 @@
     "year": 2026,
     "is_first_author": false,
     "author_role": "",
-    "citation_count": 2,
+    "citation_count": 3,
     "scholar_cid": "KriQPeEAAAAJ:ZeXyd9-uunAC"
   },
   {
@@ -143,7 +165,7 @@
     "year": 2026,
     "is_first_author": false,
     "author_role": "",
-    "citation_count": 0,
+    "citation_count": 1,
     "scholar_cid": "KriQPeEAAAAJ:qUcmZB5y_30C"
   },
   {
@@ -165,8 +187,30 @@
     "year": 2026,
     "is_first_author": false,
     "author_role": "",
-    "citation_count": 34,
+    "citation_count": 38,
     "scholar_cid": "KriQPeEAAAAJ:4TOpqqG69KYC"
+  },
+  {
+    "id": "simretract-zeroshot-simtoreal-robotic-assistance-for-retract-2026",
+    "title": "SimRetract: Zero-Shot Sim-to-Real Robotic Assistance for Retractor Take-Over in Open Surgery",
+    "authors": "X Wang, Z Yang, SE Kim, R Hardy, MP Sampson, A Reddy, A Pal, ...",
+    "venue": "arXiv preprint arXiv:2610.38234",
+    "year": 2026,
+    "is_first_author": false,
+    "author_role": "",
+    "citation_count": 0,
+    "scholar_cid": "KriQPeEAAAAJ:4JMBOYKVnBMC"
+  },
+  {
+    "id": "surgecount-a-protocolguided-composition-harness-for-bimanual-2026",
+    "title": "SurgeCount: A Protocol-Guided Composition Harness for Bimanual Surgical Sponge Counting",
+    "authors": "SE Kim, X Zhang, X Wang, P Rajpurkar",
+    "venue": "arXiv preprint arXiv:2611.31037",
+    "year": 2026,
+    "is_first_author": true,
+    "author_role": "first",
+    "citation_count": 0,
+    "scholar_cid": "KriQPeEAAAAJ:RHpTSmoSYBkC"
   },
   {
     "id": "sycophancy-llm-eacl-2026",
@@ -176,9 +220,31 @@
     "year": 2026,
     "is_first_author": false,
     "author_role": "",
-    "citation_count": 24,
+    "citation_count": 28,
     "scholar_cid": "KriQPeEAAAAJ:-f6ydRqryjwC",
     "url": ""
+  },
+  {
+    "id": "the-white-coat-effect-specialist-personas-drive-harmful-diag-2026",
+    "title": "The White Coat Effect: Specialist Personas Drive Harmful Diagnostic Drift More Than Patient Personas in Clinical LLMs",
+    "authors": "TM Kim, L Luo, SE Kim, AN Willauer, P Rajpurkar",
+    "venue": "Biocomputing 2027: Proceedings of the Pacific Symposium",
+    "year": 2026,
+    "is_first_author": false,
+    "author_role": "",
+    "citation_count": 2,
+    "scholar_cid": "KriQPeEAAAAJ:_Qo2XoVZTnwC"
+  },
+  {
+    "id": "trickortreat-adversarial-evaluation-of-multimodal-medical-re-2026",
+    "title": "Trick-or-Treat: Adversarial Evaluation of Multimodal Medical Reasoning with Synthetic Images",
+    "authors": "O Banerjee, E Lee, SE Kim, AN Willauer, CY Zhou, Z Yang, P Rajpurkar",
+    "venue": "arXiv preprint arXiv:2611.06631",
+    "year": 2026,
+    "is_first_author": false,
+    "author_role": "",
+    "citation_count": 1,
+    "scholar_cid": "KriQPeEAAAAJ:iH-uZ7U-co4C"
   },
   {
     "id": "ml-insufficient-improvement-tka-2025",
@@ -212,7 +278,7 @@
     "year": 2025,
     "is_first_author": false,
     "author_role": "",
-    "citation_count": 10,
+    "citation_count": 11,
     "scholar_cid": "KriQPeEAAAAJ:Zph67rFs4hoC"
   },
   {
@@ -352,7 +418,7 @@
     "year": 2025,
     "is_first_author": false,
     "author_role": "",
-    "citation_count": 26,
+    "citation_count": 28,
     "scholar_cid": "KriQPeEAAAAJ:MXK_kJrjxJIC",
     "url": "https://doi.org/10.48550/arXiv.2412.15264"
   },
@@ -364,7 +430,7 @@
     "year": 2025,
     "is_first_author": false,
     "author_role": "",
-    "citation_count": 3,
+    "citation_count": 4,
     "scholar_cid": "KriQPeEAAAAJ:M3ejUd6NZC8C",
     "url": "https://proceedings.mlr.press/v298/baharoon25a.html"
   },
@@ -435,7 +501,7 @@
     "year": 2024,
     "is_first_author": false,
     "author_role": "",
-    "citation_count": 38,
+    "citation_count": 40,
     "scholar_cid": "KriQPeEAAAAJ:5nxA0vEk-isC"
   },
   {
@@ -494,7 +560,7 @@
     "year": 2024,
     "is_first_author": false,
     "author_role": "",
-    "citation_count": 23,
+    "citation_count": 24,
     "scholar_cid": "KriQPeEAAAAJ:YsMSGLbcyi4C"
   },
   {
@@ -563,7 +629,7 @@
     "year": 2024,
     "is_first_author": false,
     "author_role": "",
-    "citation_count": 24,
+    "citation_count": 25,
     "scholar_cid": "KriQPeEAAAAJ:LkGwnXOMwfcC"
   },
   {
@@ -574,7 +640,7 @@
     "year": 2024,
     "is_first_author": true,
     "author_role": "first",
-    "citation_count": 31,
+    "citation_count": 33,
     "scholar_cid": "KriQPeEAAAAJ:Y0pCki6q_DkC",
     "url": "https://doi.org/10.1186/s43019-023-00204-3"
   },
