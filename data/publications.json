@@ -19,7 +19,7 @@
     "year": 2026,
     "is_first_author": true,
     "author_role": "co-first",
-    "citation_count": 32,
+    "citation_count": 33,
     "scholar_cid": "KriQPeEAAAAJ:7PzlFSSx8tAC",
     "url": "https://doi.org/10.1038/s41591-026-04252-6"
   },
@@ -31,7 +31,7 @@
     "year": 2026,
     "is_first_author": false,
     "author_role": "",
-    "citation_count": 2,
+    "citation_count": 3,
     "scholar_cid": "KriQPeEAAAAJ:HDshCWvjkbEC"
   },
   {
@@ -53,7 +53,7 @@
     "year": 2026,
     "is_first_author": false,
     "author_role": "",
-    "citation_count": 16,
+    "citation_count": 18,
     "scholar_cid": "KriQPeEAAAAJ:L8Ckcad2t8MC"
   },
   {
@@ -89,6 +89,17 @@
     "citation_count": 8,
     "scholar_cid": "KriQPeEAAAAJ:hC7cP41nSMkC",
     "url": "https://arxiv.org/abs/2603.04421"
+  },
+  {
+    "id": "ecgdreamsuite-a-benchmark-for-ecg-waveform-generation-in-pat-2026",
+    "title": "ECGDreamSuite: A Benchmark for ECG Waveform Generation in Patient World Models",
+    "authors": "E Chen, O Banerjee, A Pal, X Wang, Z Yang, CY Zhou, K He, R Hardy, ...",
+    "venue": "Machine Learning for Health 2026",
+    "year": 2026,
+    "is_first_author": false,
+    "author_role": "",
+    "citation_count": 0,
+    "scholar_cid": "KriQPeEAAAAJ:bEWYMUwI8FkC"
   },
   {
     "id": "axial-malrotation-pts-2026",
@@ -187,7 +198,7 @@
     "year": 2026,
     "is_first_author": false,
     "author_role": "",
-    "citation_count": 38,
+    "citation_count": 40,
     "scholar_cid": "KriQPeEAAAAJ:4TOpqqG69KYC"
   },
   {
@@ -418,7 +429,7 @@
     "year": 2025,
     "is_first_author": false,
     "author_role": "",
-    "citation_count": 28,
+    "citation_count": 29,
     "scholar_cid": "KriQPeEAAAAJ:MXK_kJrjxJIC",
     "url": "https://doi.org/10.48550/arXiv.2412.15264"
   },
@@ -560,7 +571,7 @@
     "year": 2024,
     "is_first_author": false,
     "author_role": "",
-    "citation_count": 24,
+    "citation_count": 25,
     "scholar_cid": "KriQPeEAAAAJ:YsMSGLbcyi4C"
   },
   {
